@@ -1,0 +1,10 @@
+name: MagmaTalismans
+version: 1.0
+main: ru.magmaworld.talismans.MagmaTalismans
+api-version: '1.21'
+commands:
+  talisman:
+    description: Управление талисманами
+    usage: /talisman <give|reload> [игрок] [id]
+    permission: magmatalismans.admin
+    
