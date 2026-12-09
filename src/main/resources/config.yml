@@ -1,0 +1,77 @@
+messages:
+  no-perm: "<gradient:#9D00FF:#FF2A1F><b>MagmaWorld</b></gradient> <dark_gray>»</dark_gray> <red>Нет прав!</red>"
+  given: "<gradient:#9D00FF:#FF2A1F><b>MagmaWorld</b></gradient> <dark_gray>»</dark_gray> <green>Вы выдали талисман</green> <white>%talisman%</white> <green>игроку</green> <white>%player%</white>"
+  reloaded: "<gradient:#9D00FF:#FF2A1F><b>MagmaWorld</b></gradient> <dark_gray>»</dark_gray> <green>Конфигурация перезагружена!</green>"
+  not-found: "<red>Талисман или игрок не найден!</red>"
+
+talismans:
+  magma:
+    name: "<gradient:#FF2A1F:#FF8800><b>Талисман Магмы</b></gradient>"
+    custom-model-data: 1001
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+6</green> <white>Урона</white>"
+      - " <red>-4</red> <white>Здоровья</white>"
+      - " <red>-30%</red> <white>Скорости атаки</white>"
+      - ""
+    attributes:
+      damage: 6.0
+      health: -4.0
+      attack-speed-percent: -30.0
+      armor: 0.0
+    effects: []
+
+  terpila:
+    name: "<gradient:#00FF88:#00AAFF><b>Талисман Терпилы</b></gradient>"
+    custom-model-data: 1002
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+4</green> <white>Брони</white>"
+      - " <green>+1</green> <white>Урона</white>"
+      - " <green>+10%</green> <white>Скорости атаки</white>"
+      - ""
+    attributes:
+      damage: 1.0
+      health: 0.0
+      attack-speed-percent: 10.0
+      armor: 4.0
+    effects: []
+
+  chaos:
+    name: "<gradient:#9D00FF:#FF0055><b>Талисман Хаоса</b></gradient>"
+    custom-model-data: 1003
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+3</green> <white>Урона</white>"
+      - " <green>+3</green> <white>Брони</white>"
+      - " <green>+4</green> <white>Здоровья</white>"
+      - ""
+    attributes:
+      damage: 3.0
+      health: 4.0
+      attack-speed-percent: 0.0
+      armor: 3.0
+    effects: []
+
+  pve:
+    name: "<gradient:#FFE600:#FF9900><b>Талисман ПВЕ</b></gradient>"
+    custom-model-data: 1004
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+2</green> <white>Брони</white>"
+      - " <aqua>Спешка III</aqua>"
+      - " <aqua>Скорость III</aqua>"
+      - ""
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 2.0
+    effects:
+      - "HASTE:3"
+      - "SPEED:3"
+      
