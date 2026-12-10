@@ -4,7 +4,23 @@ messages:
   reloaded: "<gradient:#9D00FF:#FF2A1F><b>MagmaWorld</b></gradient> <dark_gray>»</dark_gray> <green>Конфигурация перезагружена!</green>"
   not-found: "<red>Талисман или игрок не найден!</red>"
 
+anvil:
+  combine-cost: 20
+  combinations:
+    # Соединение одинаковых уровней
+    - "damage_1 + damage_1 = damage_2"
+    - "damage_2 + damage_2 = damage_max"
+    - "speed_1 + speed_1 = speed_2"
+    - "speed_2 + speed_2 = speed_max"
+    - "armor_1 + armor_1 = armor_2"
+    - "armor_2 + armor_2 = armor_max"
+    # Соединение MAX + MAX
+    - "damage_max + speed_max = max_damage_speed"
+    - "damage_max + armor_max = max_damage_armor"
+    - "speed_max + armor_max = max_speed_armor"
+
 talismans:
+  # --- СТАРЫЕ ТАЛИСМАНЫ ---
   magma:
     name: "<gradient:#FF2A1F:#FF8800><b>Талисман Магмы</b></gradient>"
     custom-model-data: 1001
@@ -20,6 +36,7 @@ talismans:
       health: -4.0
       attack-speed-percent: -30.0
       armor: 0.0
+      movement-speed-percent: 0.0
     effects: []
 
   terpila:
@@ -37,6 +54,7 @@ talismans:
       health: 0.0
       attack-speed-percent: 10.0
       armor: 4.0
+      movement-speed-percent: 0.0
     effects: []
 
   chaos:
@@ -54,6 +72,7 @@ talismans:
       health: 4.0
       attack-speed-percent: 0.0
       armor: 3.0
+      movement-speed-percent: 0.0
     effects: []
 
   pve:
@@ -71,7 +90,222 @@ talismans:
       health: 0.0
       attack-speed-percent: 0.0
       armor: 2.0
+      movement-speed-percent: 0.0
     effects:
       - "HASTE:3"
       - "SPEED:3"
-      
+
+  # --- НОВЫЕ ТАЛИСМАНЫ: УРОН ---
+  damage_1:
+    name: "<gradient:#FF4B2B:#FF416C><b>Талисман Урона I</b></gradient>"
+    custom-model-data: 1005
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+1</green> <white>Урона</white>"
+      - ""
+      - "<dark_gray>Можно объединить в наковальне (20 ур.)"
+    attributes:
+      damage: 1.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 0.0
+      movement-speed-percent: 0.0
+    effects: []
+
+  damage_2:
+    name: "<gradient:#FF4B2B:#FF416C><b>Талисман Урона II</b></gradient>"
+    custom-model-data: 1006
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+2</green> <white>Урона</white>"
+      - ""
+      - "<dark_gray>Можно объединить в наковальне (20 ур.)"
+    attributes:
+      damage: 2.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 0.0
+      movement-speed-percent: 0.0
+    effects: []
+
+  damage_max:
+    name: "<gradient:#FF0000:#FF7700><b>Талисман Урона MAX</b></gradient>"
+    custom-model-data: 1007
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+3</green> <white>Урона</white>"
+      - ""
+      - "<dark_gray>Скрещивается с другим MAX (20 ур.)"
+    attributes:
+      damage: 3.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 0.0
+      movement-speed-percent: 0.0
+    effects: []
+
+  # --- НОВЫЕ ТАЛИСМАНЫ: СКОРОСТЬ (АТРИБУТ БЕЗ ЭФФЕКТА) ---
+  speed_1:
+    name: "<gradient:#00C6FF:#0072FF><b>Талисман Скорости I</b></gradient>"
+    custom-model-data: 1008
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+1</green> <white>Скорости</white>"
+      - ""
+      - "<dark_gray>Можно объединить в наковальне (20 ур.)"
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 0.0
+      movement-speed-percent: 20.0
+    effects: []
+
+  speed_2:
+    name: "<gradient:#00C6FF:#0072FF><b>Талисман Скорости II</b></gradient>"
+    custom-model-data: 1009
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+2</green> <white>Скорости</white>"
+      - ""
+      - "<dark_gray>Можно объединить в наковальне (20 ур.)"
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 0.0
+      movement-speed-percent: 40.0
+    effects: []
+
+  speed_max:
+    name: "<gradient:#00F2FE:#4FACFE><b>Талисман Скорости MAX</b></gradient>"
+    custom-model-data: 1010
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+3</green> <white>Скорости</white>"
+      - ""
+      - "<dark_gray>Скрещивается с другим MAX (20 ур.)"
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 0.0
+      movement-speed-percent: 60.0
+    effects: []
+
+  # --- НОВЫЕ ТАЛИСМАНЫ: БРОНЯ ---
+  armor_1:
+    name: "<gradient:#F7971E:#FFD200><b>Талисман Брони I</b></gradient>"
+    custom-model-data: 1011
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+1</green> <white>Брони</white>"
+      - ""
+      - "<dark_gray>Можно объединить в наковальне (20 ур.)"
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 1.0
+      movement-speed-percent: 0.0
+    effects: []
+
+  armor_2:
+    name: "<gradient:#F7971E:#FFD200><b>Талисман Брони II</b></gradient>"
+    custom-model-data: 1012
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+2</green> <white>Брони</white>"
+      - ""
+      - "<dark_gray>Можно объединить в наковальне (20 ур.)"
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 2.0
+      movement-speed-percent: 0.0
+    effects: []
+
+  armor_max:
+    name: "<gradient:#FFB75E:#ED8F03><b>Талисман Брони MAX</b></gradient>"
+    custom-model-data: 1013
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+3</green> <white>Брони</white>"
+      - ""
+      - "<dark_gray>Скрещивается с другим MAX (20 ур.)"
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 3.0
+      movement-speed-percent: 0.0
+    effects: []
+
+  # --- ОБЪЕДИНЁННЫЕ ТАЛИСМАНЫ MAX + MAX (НЕ СКРЕЩИВАЮТСЯ ДАЛЬШЕ) ---
+  max_damage_speed:
+    name: "<gradient:#9D00FF:#FF2A1F><b>Талисман MAX+MAX [Урон + Скорость]</b></gradient>"
+    custom-model-data: 1014
+    max-tier: true
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+3</green> <white>Урона</white>"
+      - " <green>+3</green> <white>Скорости</white>"
+      - ""
+      - "<red>Максимальный ранг (нельзя объединить)</red>"
+    attributes:
+      damage: 3.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 0.0
+      movement-speed-percent: 60.0
+    effects: []
+
+  max_damage_armor:
+    name: "<gradient:#9D00FF:#FF2A1F><b>Талисман MAX+MAX [Урон + Броня]</b></gradient>"
+    custom-model-data: 1015
+    max-tier: true
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+3</green> <white>Урона</white>"
+      - " <green>+3</green> <white>Брони</white>"
+      - ""
+      - "<red>Максимальный ранг (нельзя объединить)</red>"
+    attributes:
+      damage: 3.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 3.0
+      movement-speed-percent: 0.0
+    effects: []
+
+  max_speed_armor:
+    name: "<gradient:#9D00FF:#FF2A1F><b>Талисман MAX+MAX [Скорость + Броня]</b></gradient>"
+    custom-model-data: 1016
+    max-tier: true
+    lore:
+      - ""
+      - "<gray>Держите в левой руке для активации:"
+      - " <green>+3</green> <white>Скорости</white>"
+      - " <green>+3</green> <white>Брони</white>"
+      - ""
+      - "<red>Максимальный ранг (нельзя объединить)</red>"
+    attributes:
+      damage: 0.0
+      health: 0.0
+      attack-speed-percent: 0.0
+      armor: 3.0
+      movement-speed-percent: 60.0
+    effects: []
+    
